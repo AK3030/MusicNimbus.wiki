@@ -9,10 +9,10 @@
         * comments 
         * waveform
 
-* Session: 
+# Session: 
     * Session Form
 
-* Profile:
+# Profile:
     * tracks:
          * same as above
     * Sidebar: 
