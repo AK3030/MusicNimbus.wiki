@@ -10,11 +10,10 @@
         * waveform
 
 * Session: 
-* Session Form
+    * Session Form
 
-* Profile: >
-* App: 
-* tracks, 
-* Sidebar: 
-* likes, 
-* profile info
+* Profile:
+    * tracks, 
+    * Sidebar: 
+        * likes, 
+        * profile info
