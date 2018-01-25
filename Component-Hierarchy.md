@@ -8,12 +8,12 @@
         * buttons 
         * comments 
         * waveform
-***
+
 
 
 # Session: 
     * Session Form
-***
+
 
 
 # Profile:
@@ -22,5 +22,5 @@
     * Sidebar: 
         * likes, 
         * profile info
-***
+
 
