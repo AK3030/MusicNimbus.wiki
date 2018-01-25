@@ -1,26 +1,19 @@
 # General: 
-    * App: 
-    * Navbar
-    * Stream: 
-    * Tracks: 
-        * title
-        * album cover
-        * buttons 
-        * comments 
-        * waveform
-
-
+* App: 
+* Navbar
+* Stream: 
+* Tracks: 
+    * title
+    * album cover
+    * buttons 
+    * comments 
+    * waveform
 
 # Session: 
-    * Session Form
-
-
-
+* Session Form
 # Profile:
-    * tracks:
-         * same as above
-    * Sidebar: 
-        * likes, 
+* tracks:
+    * same as above
+* Sidebar: 
+    * likes, 
         * profile info
-
-
