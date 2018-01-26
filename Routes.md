@@ -8,7 +8,7 @@
 + `/users/:username` - user profile
 + `/upload` - upload and create a track
 + `/artist/trackname` - track show
-+ `/track/trackname/edit` - update a chirp
++ `/track/trackname/edit` - update a track
 
 ---
 
@@ -19,16 +19,16 @@
 + `POST /api/users` - sign up
 
 ### `tracks`
-+ `GET /api/chirps` - returns relevant tracks (filtered by `data`/`params`)
++ `GET /api/tracks` - returns relevant tracks (filtered by `data`/`params`)
 + `GET /api/track/trackname` - returns track
-+ `POST /api/chirps` - creates a track
++ `POST /api/track` - creates a track
 + `PATCH /api/track/trackname` - edit track info
 + `DELETE /api/track/trackname` - remove a track
 
 ### `comments`
-+ `GET /api/track/comments` - returns relevant chirps (filtered by `data`/`params`)
-+ `GET /api/track/trackname` - returns track
-+ `POST /api/tracks` - creates a track
++ `GET /api/track/comments` - returns relevant comments (filtered by `data`/`params`)
++ `GET /api/track/:comment_id` - returns track
++ `POST /api/track/comments` - creates a track
 + `PATCH /api/track/trackname` - edit track info
 + `DELETE /api/track/trackname` - remove a track
 
