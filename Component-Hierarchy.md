@@ -13,8 +13,8 @@
 # Session: 
 * Session Form
 # Profile:
-* tracks:
+* Tracks Index:
     * same as above
 * Sidebar: 
-    * likes, 
-        * profile info
+    * likes
+    * profile info
