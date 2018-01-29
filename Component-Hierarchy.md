@@ -2,12 +2,13 @@
 * App: 
     * Navbar
     * Stream: 
-        * Tracks: 
-        * title
-        * album cover
-        * buttons 
-        * comments 
-        * waveform
+        * Tracks Index: 
+            * track item
+                * title
+                * album cover
+                * buttons 
+                * comments 
+                * waveform
 
 # Session: 
 * Session Form
