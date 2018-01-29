@@ -8,6 +8,6 @@ Welcome to the soundcloud wiki!
 
 [Routes](https://github.com/AK3030/soundcloud/wiki/Routes)
 
-[Sample State](https://github.com/AK3030/soundcloud/wiki/Sample-State)
+[Sample State](https://github.com/AK3030/soundcloud/wiki/Sample-State-(Artist-Page))
 
 [Wireframes](https://github.com/AK3030/soundcloud/wiki/Wireframes)
