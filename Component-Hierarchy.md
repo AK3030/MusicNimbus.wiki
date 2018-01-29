@@ -1,14 +1,13 @@
 # General: 
 * App: 
     * Navbar
-    * Stream: 
-        * Tracks Index: 
-            * track item
-                * title
-                * album cover
-                * buttons 
-                * comments 
-                * waveform
+    * Stream (Tracks Index): 
+        * track item
+            * title
+            * album cover
+            * buttons 
+            * comments 
+            * waveform
 
 # Session: 
 * Session Form
