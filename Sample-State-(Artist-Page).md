@@ -6,8 +6,8 @@
         id: 1,
         track_name: "Ghost in the Machine",
         artist_name: "The M Machine",
-        audio: ???,
-        album_cover: ???,
+        audio: aws_url,
+        album_cover: aws_url,
         author_id: 11,
         likes: 12,
         waveform: ???
@@ -19,8 +19,8 @@
         id: 2,
         track_name: "Luma",
         artist_name: "The M Machine",
-        audio: ???,
-        album_cover: ???,
+        audio: aws_url,
+        album_cover: aws_url,
         author_id: 11,
         likes: 5,
         waveform: ???
