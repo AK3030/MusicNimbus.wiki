@@ -3,6 +3,9 @@
 (homepage when logged out)
 
 ## Stream
+![Sign In/Sign Up](https://i.imgur.com/L5MeOKt.png)
+
+## Stream
 ![Stream](https://i.imgur.com/7Ogt06C.png)
 (homepage when logged in)
 
