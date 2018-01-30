@@ -17,11 +17,14 @@
 * App: 
     * Navbar
     * Session Form
-# Profile:
+
+# User Page:
 * App: 
     * Navbar
     * Tracks Index:
         * same as above
     * Sidebar: 
         * likes
+            * track name
+            * track photo
         * profile info
