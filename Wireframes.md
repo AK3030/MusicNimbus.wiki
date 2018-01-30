@@ -7,3 +7,6 @@
 ## Artist Page
 ![Artist Page](https://i.imgur.com/1cxYyLq.png)
 
+## Song Show Page
+![Song Show Page](https://i.imgur.com/ZIW4p7w.png)
+
