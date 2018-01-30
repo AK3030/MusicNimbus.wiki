@@ -44,4 +44,4 @@
         * likes (**bonus feature**)
             * track name
             * track photo
-        * profile info
+        * user bio
