@@ -35,7 +35,10 @@
 # User Page:
 * App: 
     * Navbar
-    * Tracks Index:
+    * Artist
+        *Artist Info
+        *Artist Photo
+    * Artist Tracks Index:
         * same as above
     * Sidebar: 
         * likes
