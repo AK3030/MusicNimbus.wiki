@@ -17,4 +17,5 @@
 
 (playbar is always present at bottom of page if song active)
 (search page looks identical to stream besides heading of section and songs shown)
-
+## Upload Song
+![Upload Song](https://i.imgur.com/8Fjoloe.png)
