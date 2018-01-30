@@ -6,7 +6,7 @@
             * title
             * album cover
             * buttons 
-            * comments 
+            * comments (**bonus feature**)
             * waveform
     * Playbar
         * Buttons
