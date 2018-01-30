@@ -1,8 +1,10 @@
 ## Home Page (Login / Sign Up)
 ![Thing](https://i.imgur.com/VdJ3wbO.png)
+(homepage when logged out)
 
 ## Stream
 ![Stream](https://i.imgur.com/7Ogt06C.png)
+(homepage when logged in)
 
 ## Artist Page
 ![Artist Page](https://i.imgur.com/1cxYyLq.png)
