@@ -8,7 +8,7 @@
             * buttons 
             * comments 
             * waveform
-* Playbar
+    * Playbar
 
 # Session: 
 * App: 
