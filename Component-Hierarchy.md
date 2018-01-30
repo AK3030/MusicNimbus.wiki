@@ -25,10 +25,7 @@
              * Comment Item
                  * Username
                  * comment body
-    * Playbar
-        * Buttons
-        * Progress Bar
-        * Track Time
+    * Playbar (same as above)
 
 # Login/Signup: 
 * App: 
