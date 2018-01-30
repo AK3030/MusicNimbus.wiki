@@ -36,8 +36,8 @@
 * App: 
     * Navbar
     * Artist
-        *Artist Info
-        *Artist Photo
+        * Artist Info
+        * Artist Photo
     * Artist Tracks Index:
         * same as above
     * Sidebar: 
