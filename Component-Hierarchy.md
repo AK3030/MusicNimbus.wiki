@@ -13,6 +13,23 @@
         * Progress Bar
         * Track Time
 
+# Track Show: 
+* App: 
+    * Navbar
+    * Track
+         * Track Info
+         * Waveform
+         * Track Photo
+         * Description
+         * Comment Index
+             * Comment Item
+                 * Username
+                 * comment body
+    * Playbar
+        * Buttons
+        * Progress Bar
+        * Track Time
+
 # Login/Signup: 
 * App: 
     * Navbar
