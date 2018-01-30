@@ -13,7 +13,7 @@
         * Progress Bar
         * Track Time
 
-# Session: 
+# Login/Signup: 
 * App: 
     * Navbar
     * Session Form
