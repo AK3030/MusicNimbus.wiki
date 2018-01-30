@@ -9,6 +9,9 @@
             * comments 
             * waveform
     * Playbar
+        * Buttons
+        * Progress Bar
+        * Track Time
 
 # Session: 
 * App: 
