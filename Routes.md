@@ -31,6 +31,6 @@
 + `DELETE /api/tracks/track_id` - remove a track
 
 ### `comments`
-+ `GET /api/tracks/track_id/comments` - returns relevant comments (filtered by `data`/`params`)
++ `GET /api/comments/:comment_id` - returns relevant comments (filtered by `data`/`params`)
 + `GET /api/tracks/:comment_id` - returns comment
 + `POST /api/tracks/:track_id/comments` - creates a comment
