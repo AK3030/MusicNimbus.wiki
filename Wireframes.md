@@ -1,8 +1,8 @@
-## Home Page (Login / Sign Up)
+## Home Page
 ![Thing](https://i.imgur.com/VdJ3wbO.png)
 (homepage when logged out)
 
-## Stream
+## Login / Sign Up
 ![Sign In/Sign Up](https://i.imgur.com/L5MeOKt.png)
 
 ## Stream
