@@ -32,7 +32,7 @@
     * Navbar
     * Session Form
 
-# User Page:
+# User/Artist Page:
 * App: 
     * Navbar
     * Artist
