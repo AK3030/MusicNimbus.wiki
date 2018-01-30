@@ -41,7 +41,7 @@
     * Artist Tracks Index:
         * same as above
     * Sidebar: 
-        * likes
+        * likes (**bonus feature**)
             * track name
             * track photo
         * profile info
