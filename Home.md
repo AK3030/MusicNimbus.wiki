@@ -1,4 +1,4 @@
-Welcome to the soundcloud wiki!
+Welcome to the Nimubs wiki!
 
 [Component Hierarchy](https://github.com/AK3030/soundcloud/wiki/Component-Hierarchy)
 
